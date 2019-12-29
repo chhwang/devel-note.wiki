@@ -5,6 +5,10 @@
     rm /etc/apt/sources.list.d/cuda.list*
     rm /etc/apt/sources.list.d/nvidia-*
     apt update
-    apt remove --fix-broken --purge -y libcuda* cuda-* libnvidia-* nvidia-*
+    apt remove --fix-broken --purge -y cuda-*
+    apt remove --fix-broken --purge -y nvidia-*
+    apt remove --fix-broken --purge -y libcuda* libnvidia-*
     apt autoremove -y
+    rm -rf /usr/local/cuda*
+
     
