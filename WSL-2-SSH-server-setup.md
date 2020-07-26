@@ -38,7 +38,7 @@
 
 ## Windows-side Setup
 
-1. Copy and save the following PowerShell script under a permanent directory. Note that this script is needed because the IP address of WSL 2 changes whenever we reboot the system, so this script automatically change the port forwarding rule at every startup. Suggested here: [link](https://github.com/microsoft/WSL/issues/4150#issuecomment-504209723)
+1. Copy and save the following PowerShell script under a permanent directory. (File is uploaded [here](https://github.com/chhwang/devel-note/blob/master/wsl2_port_forwarding.ps1).) Note that this script is needed because the IP address of WSL 2 changes whenever we reboot the system, so this script automatically change the port forwarding rule at every startup. Suggested here: [link](https://github.com/microsoft/WSL/issues/4150#issuecomment-504209723).
     ```
     $remoteport = bash.exe -c "ifconfig eth0 | grep 'inet '"
     $found = $remoteport -match '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}';
