@@ -19,6 +19,12 @@
 ###### Discard all changes and commits, go back to a specific commit
     git reset --hard 0d1d7fc32
 
+###### Merge currently staged changes to the latest local commit
+    git commit --amend
+
+###### Force to change the remote branch to be the same as the local one **(be very careful)**
+    git push -f
+
 ###### Revert the most recent commit
     git revert HEAD
 
