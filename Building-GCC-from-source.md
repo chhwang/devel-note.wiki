@@ -19,3 +19,5 @@ make install
 Tip 1: some versions do have compile bugs. Search for patches or select another version.
 
 Tip 2: `--disable-multilib` means we use only for 64-bit machines. In my case `make` failed when this option is missing in configuration.
+
+Tip 3: gcc-5.4.0 has a bug that the `make` fails if `g++` is not already installed .
