@@ -21,7 +21,7 @@
     sudo update-alternatives --install /usr/bin/gcc gcc $HOME/gcc-8.2.0 90
     sudo update-alternatives --config gcc
     ```
-    The number `90` means priority of this alternative (bigger number higher priority).
+    The number `90` means priority of this alternative (larger number higher priority).
 
 Tip 1: some versions do have compile bugs. Search for patches or select another version.
 
