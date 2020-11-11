@@ -8,7 +8,7 @@
     apt remove --fix-broken --purge -y cuda-*
     apt remove --fix-broken --purge -y nvidia-*
     apt remove --fix-broken --purge -y libcuda* libnvidia-*
-    apt autoremove -y
+    apt autoremove --purge -y
     rm -rf /usr/local/cuda*
 
     
