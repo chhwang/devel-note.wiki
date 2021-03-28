@@ -12,7 +12,7 @@
     git push -u origin master
 
 
-# Developing project
+# Developing the project
 ###### Change repository URL
     git remote set-url origin https://gitlab.com/chhwang/new_project.git
 
@@ -24,6 +24,9 @@
 
 ###### Force to change the remote branch to be the same as the local one **(be very careful)**
     git push -f
+
+###### Push local commits in a branch to a new remote branch
+    git push origin branch:new_branch
 
 ###### Revert the most recent commit
     git revert HEAD
@@ -50,7 +53,7 @@
     git push origin --delete branch_name
 
 
-# Checking Log
+# Checking logs
 ###### Pretty log with graph
     git log --pretty=format:"%h %s" --graph
 
@@ -61,7 +64,7 @@
     git log --stat
 
 
-# Managing Repository
+# Managing the repository
 ###### List files in repository history
     git rev-list --objects --all | git cat-file --batch-check='%(objecttype) %(objectname) %(objectsize) %(rest)' | awk '/^blob/ {print substr($0,6)}' | sort --numeric-sort --key=2 | cut --complement --characters=8-40 | numfmt --field=2 --to=iec-i --suffix=B --padding=7 --round=nearest
 
