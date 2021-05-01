@@ -10,5 +10,10 @@
     apt remove --fix-broken --purge -y libcuda* libnvidia-*
     apt autoremove --purge -y
     rm -rf /usr/local/cuda*
+    # Unload the NVIDIA driver
+    rmmod nvidia_uvm
+    rmmod nvidia_drm
+    rmmod nvidia_modeset
+    rmmod nvidia
 
     
