@@ -1,3 +1,6 @@
+    # Create a temporal workspace
+    mkdir -p .tmp_dir_for_rm_cuda
+    cd .tmp_dir_for_rm_cuda
     # Clear all packages and related files
     sed '/nvidia/d' /etc/apt/sources.list > .tmp_sources_list
     cp .tmp_sources_list /etc/apt/sources.list
@@ -15,5 +18,6 @@
     rmmod nvidia_drm
     rmmod nvidia_modeset
     rmmod nvidia
-
-    
+    # Remove the temporal workspace
+    cd ..
+    rm -rf .tmp_dir_for_rm_cuda
