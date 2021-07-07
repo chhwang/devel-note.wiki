@@ -21,3 +21,5 @@
     # Remove the temporal workspace
     cd ..
     rm -rf .tmp_dir_for_rm_cuda
+
+[Download bash script](https://raw.githubusercontent.com/chhwang/devel-note/master/uninstall-nvidia)
