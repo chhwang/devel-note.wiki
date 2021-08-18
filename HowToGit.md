@@ -28,6 +28,9 @@
 ###### Push local commits in a branch to a new remote branch
     git push origin branch:new_branch
 
+###### Delete a remote branch
+    git push origin --delete branch
+
 ###### Revert the most recent commit
     git revert HEAD
 
