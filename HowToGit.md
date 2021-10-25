@@ -25,13 +25,13 @@
 ###### Force to change the remote branch to be the same as the local one **(be very careful)**
     git push -f
 
-###### Push local commits in a branch to a new remote branch
+###### Push a local branch to a new remote branch
     git push origin branch:new_branch
 
 ###### Delete a remote branch
     git push origin --delete branch
 
-###### Revert the most recent commit
+###### Revert the latest local commit
     git revert HEAD
 
 ###### Discard all local changes and commits and synch with the remote
