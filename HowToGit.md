@@ -16,7 +16,7 @@
 ###### Change repository URL
     git remote set-url origin https://gitlab.com/chhwang/new_project.git
 
-###### Discard all changes and commits, go back to a specific commit
+###### Discard all local changes and local commits, go back to a specific remote commit
     git reset --hard 0d1d7fc32
 
 ###### Merge currently staged changes to the latest local commit
