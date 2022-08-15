@@ -14,6 +14,6 @@
 3. Mount the blob
     ```bash
     export AZURE_STORAGE_ACCOUNT=<your account name here>
-    export AZURE_STORAGE_SAS_TOKEN=<your SAS token here>
+    export AZURE_STORAGE_SAS_TOKEN="<your SAS token here>"
     blobfuse <your local mount path here> --container-name=<your container name here> --tmp-path=<your local path for temp files here>
     ```
