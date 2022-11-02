@@ -17,6 +17,8 @@
     rmmod nvidia_uvm
     rmmod nvidia_drm
     rmmod nvidia_modeset
+    rmmod nv_peer_mem
+    rmmod gdrdrv
     rmmod nvidia
     # Remove the temporal workspace
     cd ..
