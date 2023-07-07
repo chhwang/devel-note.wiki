@@ -1,0 +1,1 @@
+`gdb -ex "handle SIGSEGV stop print nopass" -ex run -ex bt -ex quit`
