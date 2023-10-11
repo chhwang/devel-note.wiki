@@ -12,6 +12,11 @@
     ```
 
 3. Mount the blob
+
+    NOTE 1: all paths to `blobfuse` should be an absolute path
+
+    NOTE 2: SAS token should be enclosed with double quotes
+
     ```bash
     export AZURE_STORAGE_ACCOUNT=<your account name here>
     export AZURE_STORAGE_SAS_TOKEN="<your SAS token here>"
